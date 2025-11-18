@@ -21,4 +21,8 @@ With a key, the app calls Anthropic; without it, a local mock generates JSON.
 npm run build
 npm run preview
 ```
+<img width="1919" height="911" alt="image" src="https://github.com/user-attachments/assets/bd328d40-3df7-4c41-93c8-da6a2c6fdf1b" />
+
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/62c39470-d157-49a8-8c41-fea26800392b" />
+
 <img width="1919" height="902" alt="image" src="https://github.com/user-attachments/assets/b9ad6c9b-3191-4d2d-a9e3-406b20bfb927" />
